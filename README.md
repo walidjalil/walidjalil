@@ -10,7 +10,7 @@ My interests include probabilistic machine learning, generative models and LLM s
 
 - [Agentic Incident Response](https://github.com/walidjalil/agentic-incident-response) – LLM agent with MCP, retrieval and open-weight model inference.
 - [Master's thesis at Electronic Arts / SEED](https://github.com/walidjalil/motion-evaluation-thesis-Electronic-Arts) – self-supervised transformers and automated evaluation of generated motion.
-- [Variational Denoising Network](https://github.com/walidjalil/DD2412_project) – NeurIPS 2019 Reproducibility Challenge, Bayesian deep learning and image denoising.
+- [Variational Denoising Network](https://github.com/walidjalil/DD2412_project) – NeurIPS 2019/2020 Reproducibility Challenge, Bayesian deep learning and image denoising.
 - [Filtering Variational Objectives](https://github.com/walidjalil/selected-ml-projects/blob/main/reports/filtering-variational-objectives.pdf) – variational recurrent networks, particle filters and adaptive resampling (report).
 - [Real NVP](https://github.com/walidjalil/ID2223-Project-Real-NVP) – normalizing flows, density estimation and mixed precision.
 - [Bachelor's thesis](https://github.com/walidjalil/KEX.Missing.Data) – statistical machine learning and missing data imputation for clinical data.
