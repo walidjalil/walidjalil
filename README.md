@@ -4,6 +4,21 @@ I recently completed my studies in Engineering Physics and Machine Learning at K
 
 My interests include probabilistic machine learning, generative models and LLM systems. More recently, I have been working with LLM agents, retrieval and open-weight model inference, including memory requirements, latency and cost.
 
+## Education
+
+**KTH Royal Institute of Technology**  
+Engineering Physics (Civilingenjör i Teknisk Fysik) & MSc in Machine Learning
+
+**Selected coursework and grades:**
+
+- Machine Learning, Advanced Course — A
+- Deep Learning, Advanced Course — A
+- Probabilistic Graphical Models — A
+- Advanced Probability Theory — B
+- Scalable Machine Learning and Deep Learning — A
+- Speech and Speaker Recognition — A
+- Speech Technology — A
+
 ## Selected projects
 
 [All project descriptions and reports](https://github.com/walidjalil/selected-ml-projects)
