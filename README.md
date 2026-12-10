@@ -1,60 +1,35 @@
-👋 Hello, World!     (**Please Note:** *This README may not be up to date*.)
+# Hi, I'm Walid
 
-I'm a recent graduate from KTH Royal Institute of Technology, where I completed an Engineering Physics program (**Swedish**: _Civilingenjör inom Teknisk Fysik_) with a Master of Science in Engineering (MSc Eng), Machine Learning. As a passionate Machine Learning Engineer and Data Scientist, I love diving into complex problems and surfacing with solutions that matter.
+I recently completed my studies in Engineering Physics and Machine Learning at KTH Royal Institute of Technology. I enjoy reading and implementing research papers, experimenting with models, and understanding how they work under the hood.
 
-Deeply fascinated by generative modeling, I've delved into various realms such as Variational Methods, Normalizing Flows, and Diffusion Models, always on the lookout for intriguing patterns and novel applications. The intersection of data engineering and machine learning is another field that captures my interest, and you'll find projects here that showcase this synergy.
+My interests include probabilistic machine learning, generative models and LLM systems. More recently, I have been working with LLM agents, retrieval and open-weight model inference, including memory requirements, latency and cost.
 
-In this digital repository, you'll find an array of projects where I've applied my skills, displaying my fascination with the interplay of physics, data, and AI. 
-<!-- This is a comment. It won't be visible in the displayed README. Each piece of code is a story of problem-solving, continual learning, and a pursuit of excellence. -->
-Feel free to dive in, and let's connect if you're interested in collaborating or discussing ideas!
+## Selected projects
 
-- 📫 How to reach me:
-- Email: **walidaj@kth.se**
-- Phone nr: **+46 (0) 705 33 44 28**
+[All project descriptions and reports](https://github.com/walidjalil/selected-ml-projects)
 
-## 🏢 Work Experience
-### Nordea Bank - Stockholm, Sweden
-**Data Analyst, Trade Finance Bank Management Team** (2018 - 2020)
-- Assisted in setting up requirements for analyzing risk-adjusted financial performance.
-- Automated special requests for import/export letters of credit (LC), providing support to the TFBM team.
-- Continued to verify the accuracy and robustness of data files destined for the Central Data Warehouse (CDW), similar to my previous work.
+- [Agentic Incident Response](https://github.com/walidjalil/agentic-incident-response) – LLM agent with MCP, retrieval and open-weight model inference.
+- [Master's thesis at SEED / Electronic Arts](https://github.com/walidjalil/motion-evaluation-thesis-Electronic-Arts) – self-supervised transformers and automated evaluation of generated motion.
+- [Variational Denoising Network](https://github.com/walidjalil/DD2412_project) – NeurIPS 2019 Reproducibility Challenge, Bayesian deep learning and image denoising.
+- [Filtering Variational Objectives](https://github.com/walidjalil/selected-ml-projects/blob/main/reports/filtering-variational-objectives.pdf) – variational recurrent networks, particle filters and adaptive resampling (report).
+- [Real NVP](https://github.com/walidjalil/ID2223-Project-Real-NVP) – normalizing flows, density estimation and mixed precision.
+- [Bachelor's thesis](https://github.com/walidjalil/KEX.Missing.Data) – statistical machine learning and missing data imputation for clinical data.
 
-### Nordea Bank - Stockholm, Sweden
-**Business Analyst, Trade & Working Capital** (2018 - 2018)
-- Assisted in a project focused on the migration of Supply Chain Finance products from Nordea Finance to Nordea Bank. The project's goal was to enable the bank to utilize a more advanced, internal ratings-based approach to calculate necessary capital for credit risk.
-- My responsibilities included verifying the accuracy and robustness of data files designated for the Central Data Warehouse (CDW), and to define specific parts of these files.
+## Experience
 
-### Atkins Global Consultancy - Abu Dhabi, UAE
-**Civil Engineering Summer Internship** (April 2016 - September 2016)
-- Developed a computational tool consisting of formulas to calculate hydraulic flows and evaporation rates in urban stormwater drainage systems.
-- Created models to predict the behavior of stormwater based on roadway gradients, pipeline capacity, water storage, and controlled infiltration into the ground. 
-- These models were primarily used for predictive analysis and not for the actual design and optimization of the infrastructure.
-- This project was undertaken on behalf of Atkins Global in collaboration with the Ministry of Transport in Abu Dhabi, UAE, to help them understand and predict stormwater behavior.
+- **SEED, Electronic Arts** – Master's thesis researcher, machine learning and motion evaluation.
+- **Nordea** – Data Analyst / Business Analyst, Trade & Working Capital (2018–2020).
 
-## 💻 Programming Languages
-I'm proficient in:
-- Python
-- R
-- Matlab
-- SQL
-- Scala
-- VBA
+## Technologies
 
-I'm a beginner and currently improving my skills in:
-- C++
-- Java
+**Languages:** Python, R, SQL, MATLAB, VBA  
+**Machine Learning:** PyTorch, TensorFlow, scikit-learn, OpenCV, pandas  
+**LLM Systems:** Hugging Face, LangChain, MCP, vLLM, tool calling, RAG, hybrid retrieval, BM25, BGE-M3, Qdrant  
+**Open-weight models:** Qwen3, Qwen4  
+**Model Training & Inference:** Multi-GPU training, PyTorch DataParallel and DistributedDataParallel, automatic mixed precision (AMP), gradient accumulation, GPU memory management  
+**Tools and Cloud:** Git, Google Cloud Platform, RunPod, AWS
 
-## 🧠 AI/ML Frameworks
-I have extensive experience with:
-- PyTorch
-- TensorFlow
-- OpenCV
-- scikit-learn
-- pandas
+## Contact
 
-## ☁️ DevOps and Cloud Platforms
-I'm experienced with:
-- Google Cloud Platform
-- AWS
-- Azure
-- Git
+[Email](mailto:walid.abduljalil@gmail.com) | [LinkedIn](https://www.linkedin.com/in/walidajalil/)
+
