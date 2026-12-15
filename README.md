@@ -4,12 +4,6 @@ I recently completed my studies in Engineering Physics and Machine Learning at K
 
 My interests include probabilistic machine learning, generative models and LLM systems. More recently, I have been working with LLM agents, retrieval and open-weight model inference, including memory requirements, latency and cost.
 
-## Current Research & Development
-
-**Continual Learning for LLM Agents (In Progress)**
-
-Exploring memory-based reinforcement learning and self-evolving agent architectures inspired by [Memento](https://arxiv.org/abs/2508.16153), [Memento-II](https://arxiv.org/abs/2512.22716) and [Memento-Skills](https://arxiv.org/abs/2603.18743). The goal is to implement and evaluate agents that learn from experience through persistent skill memory, reflective updates and adaptive retrieval without updating the underlying LLM weights.
-
 ## Education
 
 **KTH Royal Institute of Technology**  
@@ -24,6 +18,12 @@ Engineering Physics (Civilingenjör i Teknisk Fysik) & MSc in Machine Learning
 - Scalable Machine Learning and Deep Learning — A
 - Speech and Speaker Recognition — A
 - Speech Technology — A
+
+## Current Research & Development
+
+**Continual Learning for LLM Agents (In Progress)**
+
+Exploring memory-based reinforcement learning and self-evolving agent architectures inspired by [Memento](https://arxiv.org/abs/2508.16153), [Memento-II](https://arxiv.org/abs/2512.22716) and [Memento-Skills](https://arxiv.org/abs/2603.18743). The goal is to implement and evaluate agents that learn from experience through persistent skill memory, reflective updates and adaptive retrieval without updating the underlying LLM weights.
 
 ## Selected projects
 
